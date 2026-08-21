@@ -1,0 +1,36 @@
+# Kanata-UI (IrengCloud Design System v2.1)
+> Machine-Readable UI & Component Reference for AI Coding Assistants (LLMs / Agents).
+
+## System Metadata
+- Framework: Vue 3 (Composition API `<script setup>`)
+- Styling: Tailwind CSS + CSS Custom Properties (Theme-Aware)
+- Theme: Cinema Dark (#050505 base, #101012 surface, #16161a card)
+- Iconography: FontAwesome 6 Free (@fortawesome/fontawesome-free). NEVER use raw emojis.
+- Component Prefix: `Kn*` (e.g., `KnButton`, `KnServerCard`, `KnModal`)
+
+## Critical Rules for AI Code Generation
+1. NEVER output emojis for UI icons (e.g. do NOT use ⚡, 📱, 📊, 💳, ✓). ALWAYS use FontAwesome classes: `<i class="fa-solid fa-server"></i>`, `<i class="fa-brands fa-whatsapp"></i>`, `<i class="fa-solid fa-check"></i>`.
+2. ALWAYS use semantic Cinema Dark background and border classes: `bg-cinema-bg`, `bg-cinema-surface`, `bg-cinema-card`, `border-cinema-border`.
+3. ALWAYS use theme accent classes: `bg-brand`, `text-brand-light`, `border-brand`, `shadow-kn-glow`, `bg-brand-gradient`.
+4. All dialogs must use `KnModal` with `v-model` and `#footer` actions.
+
+## Package Import Path
+```javascript
+import {
+  // Primitives
+  KnButton, KnInput, KnBadge, KnSwitch, KnCheckbox, KnSpinner, KnKbd, KnAvatar, KnOtpInput,
+  // Molecules & Overlays
+  KnModal, KnDrawer, KnToast, KnDropdown, KnBreadcrumb, KnAlert, KnAccordion, KnPagination,
+  // Domain Components
+  KnCard, KnDataTable, KnStatsCard, KnEmptyState, KnServerCard, KnResourceGauge,
+  KnTerminalPreview, KnCodeBox, KnInvoiceCard, KnPaymentMethodCard, KnPortForwardingTable,
+  KnDomainMapping, KnBackupCard, KnOsSelector, KnPricingCard, KnWhatsAppDeviceCard,
+  KnTopUpPresets, KnEnvEditor, KnDangerZone, KnActivityTimeline, KnNodeCard
+} from '@/kanata-ui/src' // or relative path '../kanata-ui/src'
+```
+
+## Detailed Documentation Files
+- Full AI Specification: /home/roy/ireng/kanata-ui/AI_DOCS.md
+- Human README: /home/roy/ireng/kanata-ui/README.md
+- Showcase Entry: /home/roy/ireng/kanata-ui/src/showcase/App.vue
+- Theme Colors Token: /home/roy/ireng/kanata-ui/src/tokens/colors.js

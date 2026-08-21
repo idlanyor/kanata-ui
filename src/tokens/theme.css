@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Dynamic RGB Tokens */
+  --theme-brand-500-rgb: 14 165 233;
+  --theme-brand-600-rgb: 2 132 199;
+  --theme-brand-400-rgb: 56 189 248;
+  --theme-brand-500: #0ea5e9;
+  --theme-secondary-rgb: 217 70 239;
+  --theme-secondary: #d946ef;
+
+  /* Kanata Semantic Tokens */
+  --kn-bg: #050505;
+  --kn-surface: #0e0e11;
+  --kn-surface-2: #16161c;
+  --kn-text: #f3f4f6;
+  --kn-text-soft: #9ca3af;
+  --kn-muted: #6b7280;
+  --kn-border: #23232a;
+}
+
+.light {
+  --kn-bg: #f8fafc;
+  --kn-surface: #ffffff;
+  --kn-surface-2: #f1f5f9;
+  --kn-text: #0f172a;
+  --kn-text-soft: #475569;
+  --kn-muted: #94a3b8;
+  --kn-border: #e2e8f0;
+}
+
+/* Custom Scrollbar for Kanata UI */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.1);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(120, 120, 140, 0.25);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(120, 120, 140, 0.45);
+}
